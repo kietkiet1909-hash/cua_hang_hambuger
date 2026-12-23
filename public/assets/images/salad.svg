@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="title">
+  <title id="title">Fresh garden salad</title>
+  <ellipse cx="240" cy="292" rx="190" ry="29" fill="#5a442c" opacity=".1"/>
+  <path fill="#f5eee2" stroke="#ded0bf" stroke-width="8" d="M57 155c15 101 81 153 183 153s168-52 183-153z"/>
+  <path fill="#7e9d54" d="M79 158c6-53 40-68 70-35 5-57 52-69 79-24 34-48 79-26 78 24 46-33 86 0 78 46-91 61-235 57-305-11z"/>
+  <path fill="#4e713d" d="M137 153c-6-49 31-63 54-23 13-49 59-48 70-2 28-43 64-23 57 19 34-23 63-4 50 31-59 27-156 30-231-1z"/>
+  <g fill="#e96549" stroke="#b84231" stroke-width="4"><circle cx="154" cy="165" r="18"/><circle cx="242" cy="127" r="19"/><circle cx="322" cy="166" r="17"/></g>
+  <g fill="#f3d16f"><path d="m192 181 28-26 20 24-27 25z"/><path d="m276 181 24-21 18 20-23 22z"/></g>
+  <g fill="#fff3d4"><ellipse cx="181" cy="111" rx="8" ry="4" transform="rotate(-22 181 111)"/><ellipse cx="282" cy="105" rx="8" ry="4" transform="rotate(23 282 105)"/></g>
+</svg>

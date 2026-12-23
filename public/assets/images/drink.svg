@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="title">
+  <title id="title">Fresh lemonade</title>
+  <ellipse cx="240" cy="315" rx="120" ry="18" fill="#5a442c" opacity=".1"/>
+  <path fill="#fffdf5" stroke="#dbcdb9" stroke-width="8" d="m139 83 202-2-23 211c-4 28-26 43-52 43h-50c-26 0-47-15-51-43z"/>
+  <path fill="#f7d96c" d="m147 156 185-2-14 138c-3 23-19 34-41 34h-49c-23 0-39-11-42-34z"/>
+  <path fill="#fff" opacity=".6" d="m169 99 46-1-17 88-38 1z"/>
+  <path fill="#e3f3fb" stroke="#bddbe9" stroke-width="5" d="m224 126 55-17 27 44-48 18z"/>
+  <path fill="#e3f3fb" stroke="#bddbe9" stroke-width="5" d="m167 205 44-13 25 36-39 16z"/>
+  <path fill="#76a858" stroke="#588144" stroke-width="5" d="M270 79c15-46 53-57 91-28-16 37-49 48-91 28z"/>
+  <path fill="#8bb768" d="M279 77c26-13 49-20 69-22"/>
+  <path stroke="#d34e31" stroke-linecap="round" stroke-width="13" d="m248 117 18-88"/>
+</svg>

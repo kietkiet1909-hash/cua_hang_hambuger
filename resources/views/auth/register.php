@@ -1,0 +1,8 @@
+<?php
+/** @var list<string> $errors */
+$title = __('auth.register');
+?>
+<section class="auth-section"><div class="auth-card"><div class="auth-heading"><span class="brand-mark" aria-hidden="true">B<span>&</span>B</span><span class="eyebrow"><?= e(__('brand.tagline')) ?></span><h1><?= e(__('auth.register')) ?></h1><p><?= e(__('auth.register_text')) ?></p></div>
+<?php if ($errors): ?><div class="alert alert-error" role="alert"><?php foreach ($errors as $error): ?><p><?= e($error) ?></p><?php endforeach; ?></div><?php endif; ?>
+<form method="post" class="form-stack" novalidate><?= csrfField() ?><label><?= e(__('checkout.name')) ?><input name="name" required minlength="2" maxlength="100" autocomplete="name" value="<?= e($_POST['name'] ?? '') ?>"></label><label><?= e(__('auth.email')) ?><input type="email" name="email" required maxlength="190" autocomplete="email" value="<?= e($_POST['email'] ?? '') ?>"></label><label><?= e(__('auth.password')) ?><span class="password-field"><input type="password" id="register-password" name="password" required minlength="10" autocomplete="new-password"><button class="password-toggle" type="button" data-password-toggle="register-password" aria-label="<?= e(__('auth.show_password')) ?>"><?= e(__('auth.show_password')) ?></button></span><small class="form-hint"><?= e(__('validation.password')) ?></small></label><button class="button button-primary button-full" type="submit"><?= e(__('auth.submit_register')) ?></button></form>
+<p class="auth-switch"><?= e(__('auth.have_account')) ?> <a href="<?= e(url('login')) ?>"><?= e(__('auth.submit_login')) ?></a></p></div></section>

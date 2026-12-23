@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="title">
+  <title id="title">Golden french fries</title>
+  <g stroke="#c77d27" stroke-linejoin="round" stroke-width="7">
+    <path fill="#edb33c" d="m125 58 47-8 40 158-49 12z"/><path fill="#f5c753" d="m194 42 49-1 10 168-49 3z"/>
+    <path fill="#e8a52f" d="m263 53 49 9-27 157-49-8z"/><path fill="#f4c252" d="m329 78 46 17-54 146-45-17z"/>
+    <path fill="#de9831" d="m101 99 45-18 60 146-48 18z"/>
+    <path fill="#d34e31" d="m115 191 248-6 33 130c-76 25-225 26-310 2z"/>
+    <path fill="#eb6845" stroke="none" d="m115 191 248-6-4 23-241 8z"/>
+  </g>
+  <g fill="#fff0b0"><circle cx="158" cy="284" r="5"/><circle cx="211" cy="294" r="5"/><circle cx="267" cy="282" r="5"/><circle cx="327" cy="293" r="5"/></g>
+</svg>

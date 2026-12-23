@@ -1,0 +1,8 @@
+Options -Indexes
+<FilesMatch "^(?:\.env(?:\..*)?|README\.md|.*\.sql|.*\.log)$">
+    Require all denied
+</FilesMatch>
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(?:app|config|database|languages|resources|routes|storage)/ - [F,L,NC]
+</IfModule>

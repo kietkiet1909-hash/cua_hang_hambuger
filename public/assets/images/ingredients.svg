@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 500" role="img" aria-labelledby="title">
+  <title id="title">Fresh local ingredients on a kitchen table</title>
+  <rect width="780" height="500" rx="24" fill="#eee7d8"/>
+  <path fill="#d7c6a9" d="M0 356h780v144H0z"/>
+  <path stroke="#c4af8d" stroke-width="4" d="M0 395h780M0 438h780"/>
+  <ellipse cx="414" cy="351" rx="231" ry="56" fill="#c6b79f"/>
+  <ellipse cx="414" cy="331" rx="231" ry="56" fill="#fffaf0"/>
+  <ellipse cx="414" cy="324" rx="202" ry="38" fill="#719252"/>
+  <path fill="#487542" d="M233 320c16-87 73-98 109-35 14-99 100-108 117-18 46-74 103-45 92 32 65-48 118-2 83 55H271z"/>
+  <g fill="#e35943"><circle cx="340" cy="309" r="28"/><circle cx="436" cy="278" r="31"/><circle cx="515" cy="315" r="26"/><circle cx="598" cy="302" r="22"/></g>
+  <g fill="#f1ca68"><path d="m376 344 37-28 27 34-39 24z"/><path d="m486 334 37-21 23 32-39 23z"/><path d="m281 323 31-23 24 32-34 20z"/></g>
+  <g fill="#f4eee1" stroke="#d8cbb7" stroke-width="5"><path d="M90 350c4-76 25-124 60-124s56 48 60 124z"/><path d="M608 357c3-66 22-108 52-108s49 42 52 108z"/></g>
+  <path fill="#bd7740" d="M130 221c-18-28-9-55 13-58 20-3 27 19 21 41 13-27 39-33 49-14 11 22-8 44-38 53z"/>
+  <path fill="#91ab60" d="M646 243c-22-35-9-67 18-68 25-1 31 26 21 52 18-30 47-34 57-11 10 27-15 53-52 57z"/>
+</svg>
